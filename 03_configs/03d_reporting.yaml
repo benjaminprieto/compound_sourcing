@@ -1,0 +1,13 @@
+# 03d — Final reporting
+formats: ["html", "excel"]
+
+content:
+  include_structures: true
+  include_pricing: true
+  include_clusters: true
+  include_top_analogs: true
+  top_n: 100
+
+template:
+  html: "default"
+  branding: "environ"

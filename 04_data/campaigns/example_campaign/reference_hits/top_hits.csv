@@ -1,0 +1,11 @@
+compound_id,smiles,score
+HIT-001,Cc1ccc(NC(=O)c2ccccc2)cc1,0.92
+HIT-002,COc1ccc(NC(=O)c2ccc(F)cc2)cc1,0.88
+HIT-003,O=C(Nc1ccc(Cl)cc1)c2ccccc2,0.85
+HIT-004,CC(=O)Nc1ccc(O)cc1,0.81
+HIT-005,Nc1ccc(S(=O)(=O)N)cc1,0.78
+HIT-006,Cc1ccc(O)cc1,0.74
+HIT-007,c1ccc2[nH]ccc2c1,0.71
+HIT-008,Cn1cnc2c1c(=O)n(C)c(=O)n2C,0.68
+HIT-009,O=C(O)c1ccc(N)cc1,0.65
+HIT-010,Cc1ncc(C(F)(F)F)cn1,0.62

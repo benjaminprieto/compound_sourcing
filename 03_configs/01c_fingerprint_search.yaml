@@ -1,0 +1,13 @@
+# 01c — 2D fingerprint similarity
+fingerprint:
+  type: "morgan"
+  radius: 2
+  n_bits: 2048
+
+search:
+  threshold: 0.8
+  max_analogs_per_reference: 100
+
+parallel:
+  enabled: true
+  num_workers: 4

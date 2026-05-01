@@ -1,0 +1,19 @@
+# 02e — Consolidated vendor assessment
+api_settings:
+  rate_limit_delay: 1.0
+  concurrent_requests: 10
+  cache_ttl_hours: 24
+
+pricing_filters:
+  max_price_usd: 1000
+  min_quantity_mg: 1
+  max_delivery_days: 30
+
+selection:
+  prefer_cheapest: true
+  prefer_fastest: false
+
+output:
+  include_pricing: true
+  include_vendor_details: true
+  group_by_availability: true

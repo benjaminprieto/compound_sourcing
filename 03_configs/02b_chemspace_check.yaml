@@ -1,0 +1,11 @@
+# 02b — ChemSpace check
+api:
+  base_url: "https://api.chem-space.com"
+  api_key_env: "CHEMSPACE_API_KEY"
+  rate_limit_delay: 1.0
+  timeout_seconds: 30
+  max_retries: 3
+
+search:
+  similarity_search: false
+  exact_match: true

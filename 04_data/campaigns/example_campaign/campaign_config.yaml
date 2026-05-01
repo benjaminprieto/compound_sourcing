@@ -1,0 +1,46 @@
+# Example campaign — kinase fragment hit expansion
+# This is a tiny synthetic campaign you can run end-to-end without external data.
+campaign_id: "example_campaign"
+description: "Example kinase fragment hit expansion (10 hits, ~100-compound DB)"
+
+reference_hits:
+  input_file: "reference_hits/top_hits.csv"
+  format: "csv"
+  id_column: "compound_id"
+  smiles_column: "smiles"
+  score_column: "score"
+
+# Local databases — only used by the 00b / 01a / 01b / 01c modules. Keep
+# 'enabled: false' to run the API-first pipeline (default).
+databases:
+  example_local:
+    enabled: false
+    path: "databases/example_db.smi"
+    download_if_missing: false
+
+similarity:
+  # Default mode: API-based similarity (PubChem free, ChemSpace if key set).
+  # Local methods (fingerprint/pharmacophore/shape) still available — enable
+  # them in 01e_api_similarity.yaml or run with `bash run_pipeline.sh ... local`.
+  mode: "api"
+  api_threshold: 0.85
+  max_analogs_per_hit: 50
+  max_total_analogs: 1000
+
+vendors:
+  enabled: ["molport", "chemspace", "mcule", "enamine"]
+  timeout_seconds: 30
+  max_retries: 3
+  cache_results: true
+
+analysis:
+  clustering:
+    enabled: true
+    method: "butina"
+    threshold: 0.6
+  visualization:
+    enabled: true
+    max_structures_per_image: 12
+  reporting:
+    formats: ["html", "excel"]
+    include_structures: true

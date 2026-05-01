@@ -1,0 +1,14 @@
+# 00a — Hit parsing
+input_validation:
+  required_columns: ["compound_id", "smiles"]
+  optional_columns: ["score", "source"]
+  max_compounds: 10000
+
+processing:
+  standardize_smiles: true
+  remove_duplicates: true
+  validate_chemistry: true
+
+output:
+  format: "csv"
+  include_sdf: true

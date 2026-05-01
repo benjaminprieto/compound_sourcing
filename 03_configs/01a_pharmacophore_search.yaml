@@ -1,0 +1,13 @@
+# 01a — Pharmacophore similarity search
+search:
+  threshold: 0.7
+  max_analogs_per_reference: 100
+  min_features_match: 3
+
+scoring:
+  method: "tanimoto"
+  weight_features: true
+
+parallel:
+  enabled: true
+  num_workers: 4

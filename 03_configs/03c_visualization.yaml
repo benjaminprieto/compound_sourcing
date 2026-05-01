@@ -1,0 +1,11 @@
+# 03c — Visualization
+grid:
+  max_structures_per_image: 20
+  image_size: [400, 400]
+  mols_per_row: 4
+
+comparison:
+  show_reference: true
+  highlight_substructure: true
+
+formats: ["png", "svg"]

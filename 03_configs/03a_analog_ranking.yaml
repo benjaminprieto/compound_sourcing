@@ -1,0 +1,14 @@
+# 03a — Analog ranking
+scoring:
+  weights:
+    similarity: 0.5
+    vendor_availability: 0.3
+    drug_likeness: 0.2
+
+filters:
+  # Set to true once vendor APIs are configured to drop analogs with no supplier.
+  require_available: false
+  max_price_usd: 500
+
+output:
+  top_n: 500

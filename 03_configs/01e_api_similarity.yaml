@@ -1,0 +1,33 @@
+# 01e — API-based similarity search
+# Default: PubChem (free, no key). Add 'chemspace' to backends and export
+# CHEMSPACE_API_KEY to also query ChemSpace's catalog (every analog purchasable).
+
+backends:
+  - pubchem
+  # - chemspace
+
+# Settings shared by all backends; overridden by per-backend blocks below.
+common:
+  search:
+    threshold: 0.8
+    max_analogs_per_reference: 100
+  api:
+    timeout_seconds: 60
+    rate_limit_delay: 0.25
+    max_retries: 3
+
+pubchem:
+  search:
+    threshold: 0.85   # PubChem fastsim — high signal, lots of compounds
+    max_analogs_per_reference: 100
+  api:
+    rate_limit_delay: 0.25  # ~4 req/s, well under PubChem's 5 req/s limit
+
+chemspace:
+  api:
+    api_key_env: "CHEMSPACE_API_KEY"
+    rate_limit_delay: 0.5
+    search_endpoint: "https://api.chem-space.com/v3/search/similar"
+  search:
+    threshold: 0.7
+    max_analogs_per_reference: 100

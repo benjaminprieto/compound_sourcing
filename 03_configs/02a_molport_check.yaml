@@ -1,0 +1,11 @@
+# 02a — MolPort check
+api:
+  base_url: "https://api.molport.com"
+  api_key_env: "MOLPORT_API_KEY"
+  rate_limit_delay: 1.0
+  timeout_seconds: 30
+  max_retries: 3
+
+search:
+  similarity_search: false
+  exact_match: true

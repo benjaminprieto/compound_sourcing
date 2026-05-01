@@ -1,0 +1,11 @@
+# 02c — Mcule check
+api:
+  base_url: "https://mcule.com/api/v1"
+  api_key_env: "MCULE_API_KEY"
+  rate_limit_delay: 1.0
+  timeout_seconds: 30
+  max_retries: 3
+
+search:
+  similarity_search: false
+  exact_match: true

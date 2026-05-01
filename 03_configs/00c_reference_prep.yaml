@@ -1,0 +1,14 @@
+# 00c — Reference compound preparation
+conformers:
+  generate_3d: true
+  num_conformers: 10
+  energy_minimization: true
+  force_field: "MMFF94"
+
+pharmacophore:
+  generate_features: true
+  feature_definitions: "default"
+
+output:
+  format: "csv"
+  include_sdf: true

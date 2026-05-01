@@ -1,0 +1,12 @@
+# 01b — 3D shape similarity
+search:
+  threshold: 0.6
+  max_analogs_per_reference: 100
+
+scoring:
+  method: "shape_tanimoto"
+  align_conformers: true
+
+parallel:
+  enabled: true
+  num_workers: 4

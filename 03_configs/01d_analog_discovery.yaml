@@ -1,0 +1,33 @@
+# 01d — Consolidated analog discovery
+similarity_search:
+  parallel_processing: true
+  num_workers: 4
+  batch_size: 1000
+
+database_search:
+  chunk_size: 10000
+  memory_limit_gb: 8
+
+filtering:
+  drug_likeness:
+    enabled: true
+    lipinski_rule: true
+    max_molecular_weight: 500
+    min_molecular_weight: 100
+
+consensus:
+  # Weights are normalised internally; methods that produced no results are
+  # ignored. Tune per campaign — API methods get higher weight by default
+  # because they search live, vendor-cataloged catalogs.
+  weights:
+    pubchem: 0.4
+    chemspace: 0.3
+    pharmacophore: 0.1
+    fingerprint: 0.1
+    shape: 0.1
+  min_methods_agree: 1
+
+output:
+  max_analogs_per_hit: 100
+  similarity_threshold: 0.7
+  deduplicate: true

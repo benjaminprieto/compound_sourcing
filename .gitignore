@@ -1,0 +1,54 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Virtual envs
+.venv/
+venv/
+env/
+.env
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific: large data and results
+04_data/campaigns/*/databases/*
+!04_data/campaigns/*/databases/.gitkeep
+05_results/*/
+*.sdf
+*.mol2
+*.pdb
+*.pkl
+*.pickle
+
+# Logs
+*.log
+logs/
+
+# Notebooks
+.ipynb_checkpoints/

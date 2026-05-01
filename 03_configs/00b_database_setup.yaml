@@ -1,0 +1,14 @@
+# 00b — Chemical database setup
+download:
+  enabled: true
+  max_retries: 3
+  timeout_seconds: 300
+
+zinc:
+  subset: "druglike"
+  formats: ["sdf"]
+
+validation:
+  check_smiles: true
+  # Sanity floor on database file size; raise to e.g. 1 for real ZINC subsets.
+  min_size_mb: 0

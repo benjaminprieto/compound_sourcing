@@ -1,0 +1,12 @@
+# 03b — Diversity clustering
+method: "butina"  # butina | hierarchical
+threshold: 0.6
+
+fingerprint:
+  type: "morgan"
+  radius: 2
+  n_bits: 2048
+
+output:
+  pick_centroids: true
+  max_clusters: 100
